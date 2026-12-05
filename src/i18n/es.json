@@ -5,9 +5,9 @@
   "pathPrefix": "../",
   "countryName": "España",
   "meta": {
-    "title": "Copisteria Celia · Còpies i impressions al Carrer del Jardí · Vilanova i la Geltrú",
-    "description": "Copisteria al Carrer del Jardí, 76, Vilanova i la Geltrú. Fotocòpies, impressions en color, enquadernació i plastificat, amb tracte de casa.",
-    "ogAlt": "Copisteria Celia, copisteria a Vilanova i la Geltrú"
+    "title": "Copisteria Celia · Copias e impresiones en la Calle del Jardí · Vilanova i la Geltrú",
+    "description": "Copistería en la Calle del Jardí, 76, Vilanova i la Geltrú. Fotocopias, impresiones en color, encuadernación y plastificado, con trato de casa.",
+    "ogAlt": "Copisteria Celia, copistería en Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Copistería · Vilanova i la Geltrú"
@@ -24,8 +24,8 @@
   },
   "hero": {
     "eyebrow": "Carrer del Jardí, 76 · Vilanova i la Geltrú",
-    "title": "Còpies i impressions al Carrer del Jardí",
-    "subtitle": "Una copisteria familiar amb anys d'ofici: el document que has d'entregar demà, el treball que s'ha d'enquadernar i el plànol que ha d'anar a l'obra surten d'aquí el mateix dia.",
+    "title": "Copias e impresiones en la Calle del Jardí",
+    "subtitle": "Una copistería familiar con años de oficio: el documento que tienes que entregar mañana, el trabajo que hay que encuadernar y el plano que debe ir a la obra salen de aquí el mismo día.",
     "ctaPrimary": "Llamar a la copistería",
     "ctaSecondary": "Cómo llegar",
     "fact1": "Fotocopias e impresión en color",
@@ -37,10 +37,10 @@
   },
   "about": {
     "eyebrow": "La copistería",
-    "title": "Una copisteria familiar que no falla",
-    "lead": "Copisteria Celia és una copisteria al Carrer del Jardí, a Vilanova. Un negoci familiar que fa la feina de sempre amb la cura de qui la fa des de fa anys.",
-    "body1": "El que es fa aquí és el de cada dia: còpies, impressions, enquadernacions i plastificats. La diferència és que qui t'atén és qui fa la feina, i que quan hi ha pressa —un treball per demà, un document per a una reunió— es nota que hi ha ofici darrere del taulell.",
-    "body2": "Els clients en destaquen la professionalitat i la rapidesa quan el temps apreta. Un negoci de barri que resol el que calgui sense fer-te esperar un enviament.",
+    "title": "Una copistería familiar que no falla",
+    "lead": "Copisteria Celia es una copistería en la Calle del Jardí, en Vilanova. Un negocio familiar que hace el trabajo de siempre con el cuidado de quien lo hace desde hace años.",
+    "body1": "Lo que se hace aquí es lo de cada día: copias, impresiones, encuadernaciones y plastificados. La diferencia es que quien te atiende es quien hace el trabajo, y que cuando hay prisa —un trabajo para mañana, un documento para una reunión— se nota que hay oficio detrás del mostrador.",
+    "body2": "Los clientes destacan la profesionalidad y la rapidez cuando el tiempo aprieta. Un negocio de barrio que resuelve lo que haga falta sin hacerte esperar un envío.",
     "fact1Label": "Trabajos al momento",
     "fact1Value": "Copias e impresiones",
     "fact2Label": "Para particulares y empresas",
@@ -113,8 +113,8 @@
   "aside": {
     "eyebrow": "Acabados y papeles",
     "title": "El detalle que hace que el papel dure",
-    "text": "La diferència entre un document que s'aguanta i un que es desmunta sol és l'acabat. Aquí es treballa amb paper de diversos gramatges i amb els acabats que es fan servir cada dia en oficina, escola i obra.",
-    "note": "Si no saps quin paper o quin acabat et convé, explica per a què és i et proposem el més adequat.",
+    "text": "La diferencia entre un documento que aguanta y uno que se desmonta solo es el acabado. Aquí se trabaja con papel de varios gramajes y con los acabados que se usan cada día en oficina, escuela y obra.",
+    "note": "Si no sabes qué papel o qué acabado te conviene, explica para qué es y te proponemos el más adecuado.",
     "chip1": "Papel 80–250 g",
     "chip2": "Espiral y canutillo",
     "chip3": "Plastificado",
@@ -165,13 +165,14 @@
     "whatsappCta": "Escribir por WhatsApp"
   },
   "footer": {
-    "tagline": "Copisteria i impressió al Carrer del Jardí, Vilanova i la Geltrú.",
+    "tagline": "Copistería e impresión en la Calle del Jardí, Vilanova i la Geltrú.",
     "navTitle": "Secciones",
     "contactTitle": "Contacto",
     "legalTitle": "Información",
     "siteLink": "Ficha en Google",
     "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
   },
+  "brand_sub": "Copistería · Vilanova i la Geltrú",
   "cookies": {
     "policy": "Cookies",
     "accept": "Aceptar",
@@ -191,7 +192,7 @@
     "priceNowLabel": "Con nosotros",
     "priceNow": "120 €",
     "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomas: catalán, castellano e inglés",
       "Preparada para Google y para los asistentes de IA",
@@ -209,6 +210,6 @@
     "pill": "¿Qué pasa con esta web?",
     "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
     "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

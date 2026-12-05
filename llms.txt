@@ -48,11 +48,11 @@ No cal reservar res: véns, diem què necessites i ho preparem al taulell.
 
 ## Languages
 
-- [Català](https://copisteriacelia.vilanovailageltru.info/) — default
-- [Español](https://copisteriacelia.vilanovailageltru.info/es/)
-- [English](https://copisteriacelia.vilanovailageltru.info/en/)
+- [Català](https://copisteria-celia.vilanovailageltru.info/) — default
+- [Español](https://copisteria-celia.vilanovailageltru.info/es/)
+- [English](https://copisteria-celia.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://copisteriacelia.vilanovailageltru.info
-- Sitemap: https://copisteriacelia.vilanovailageltru.info/sitemap.xml
+- Home: https://copisteria-celia.vilanovailageltru.info
+- Sitemap: https://copisteria-celia.vilanovailageltru.info/sitemap.xml
